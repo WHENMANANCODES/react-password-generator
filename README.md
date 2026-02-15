@@ -1,16 +1,34 @@
-# React + Vite
+React Password Generator
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A dynamic and interactive password generator built with React and Vite.
+Generate secure passwords of any length with optional numbers and special characters, and copy them with a single click.
 
-Currently, two official plugins are available:
+🔹Tech Stack
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+React 18
 
-## React Compiler
+Vite
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Tailwind CSS
 
-## Expanding the ESLint configuration
+JavaScript (ES6+)
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+🔹 Features
+
+Generate passwords of custom length
+
+Option to include numbers
+
+Option to include special characters
+
+Copy to clipboard functionality
+
+Built using React Hooks (useState, useEffect, useRef)
+
+Responsive and interactive UI with Tailwind CSS
+
+Demo :
+You can try it live here : react-password-generator-pzqqjd4z3.vercel.app
+
+You can try it live here:
+react-password-generator-pzqqjd4z3.vercel.app
